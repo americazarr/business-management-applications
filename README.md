@@ -1,2 +1,61 @@
-# business-management-applications
-Three business applications for inventory, shopping lists, waitlist and price management using C#, ASP.NET Core MVC and PostgreSQL.
+# Business Management Applications
+
+I developed these three web applications to practice turning everyday business processes into structured, database-backed systems. The projects cover inventory and purchasing, waitlist administration, and price management.
+
+**C# · ASP.NET Core MVC (.NET 8) · Entity Framework Core · PostgreSQL · Razor**
+
+## Projects at a glance
+
+| Application | Business purpose | Features | Contribution |
+| --- | --- | --- | --- |
+| Inventory & Shopping List | Organize stock and purchasing requirements | Inventory records, product categories, expiration dates, shopping lists | Team project with Paola |
+| Waitlist Management | Maintain and update applications | Create, display and edit waitlist records | Individual project |
+| Price List Management | Maintain a structured product price list | Create and display items, units of measure and amounts | Individual project |
+
+## 1. Inventory & Shopping List Management
+
+This application brings inventory information and shopping requirements into two related operational workflows. I worked with Paola on the project using ASP.NET Core MVC and PostgreSQL.
+
+- Inventory: item name, amount, unit of measure, category and expiration date.
+- Shopping list: item name, amount, unit of measure and category.
+- Separate controllers and Razor views for displaying and adding records.
+
+The data structure provides a foundation for future stock monitoring, procurement reporting and expiration tracking. Those analytics are potential extensions, not features implemented in the original application.
+
+## 2. Waitlist Management
+
+I built an application for maintaining waitlist entries and updating application information. The original model tracks a record identifier, date, child name and application date.
+
+- Display existing entries.
+- Register a new entry using a form.
+- Edit an existing entry.
+
+No personal records are included in this portfolio.
+
+## 3. Price List Management
+
+I built a smaller application to maintain a consistent list of item names, units of measure and amounts. This project demonstrates creating records, persisting them in the database and displaying them through a web interface.
+
+## Application architecture
+
+
+~~~mermaid
+flowchart TD
+    A[Browser] --> B[Razor forms and views]
+    B --> C[ASP.NET Core MVC controllers]
+    C --> D[Entity Framework Core]
+    D --> E[(PostgreSQL)]
+    F[Inventory and shopping lists] --- C
+    G[Waitlist records] --- C
+    H[Price lists] --- C
+~~~
+
+The diagram represents the shared architectural pattern, not a single integrated deployment. Each project is a separate application.
+
+## What I take from these projects
+
+My interest is in the connection between business operations and technology: understanding what information a process needs, organizing that information in a relational data model, and building an interface that makes it easier to enter and maintain records. These projects complement my cloud backend work on [PawData](https://github.com/americazarr/pawdata-portfolio).
+
+## Source and privacy
+
+This portfolio documents the original projects. Private configuration, database credentials, personal records, and generated build files are excluded. The projects are not presented as live applications or as production-ready systems.
