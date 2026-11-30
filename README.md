@@ -38,7 +38,6 @@ I built a smaller application to maintain a consistent list of item names, units
 
 ## Application architecture
 
-
 ~~~mermaid
 flowchart TD
     A[Browser] --> B[Razor forms and views]
@@ -57,5 +56,7 @@ The diagram represents the shared architectural pattern, not a single integrated
 My interest is in the connection between business operations and technology: understanding what information a process needs, organizing that information in a relational data model, and building an interface that makes it easier to enter and maintain records. These projects complement my cloud backend work on [PawData](https://github.com/americazarr/pawdata-portfolio).
 
 ## Source and privacy
+
+[View original C# source excerpts](SOURCE_EXCERPTS.md).
 
 This portfolio documents the original projects. Private configuration, database credentials, personal records, and generated build files are excluded. The projects are not presented as live applications or as production-ready systems.
