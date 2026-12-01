@@ -4,7 +4,7 @@ Selected excerpts from the original C# applications, with indentation normalized
 
 ## Inventory & Shopping List Management
 
-Collaborative project with Paola.
+Teamwork.
 
 ### Inventory.cs
 
